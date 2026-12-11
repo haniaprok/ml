@@ -27,5 +27,13 @@
 ### Opcja B: Uruchomienie lokalne (Python 3.10+)
 1. Sklonuj repozytorium:
    ```bash
-   git clone [https://github.com/TWOJ_LOGIN/EkoDecyzja-AI.git](https://github.com/TWOJ_LOGIN/EkoDecyzja-AI.git)
+   git clone (https://github.com/haniaprok/ml)
    cd EkoDecyzja-AI
+
+
+
+
+
+
+
+
